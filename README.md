@@ -384,6 +384,11 @@ Read the [UMA book](https://www.universalmicroservices.com/) and the
 ### Releases
 
 - [docs/releases/v0.17.1.md](docs/releases/v0.17.1.md) — current release notes
+- [docs/releases/v0.17.0.md](docs/releases/v0.17.0.md) — prior release notes
+- [docs/releases/v0.16.2.md](docs/releases/v0.16.2.md) — prior release notes
+- [docs/releases/v0.16.1.md](docs/releases/v0.16.1.md) — prior release notes
+- [docs/releases/v0.16.0.md](docs/releases/v0.16.0.md) — prior release notes
+- [docs/releases/v0.15.0.md](docs/releases/v0.15.0.md) — prior release notes
 - [docs/releases/v0.14.0.md](docs/releases/v0.14.0.md) — prior release notes
 - [docs/releases/v0.13.0.md](docs/releases/v0.13.0.md) — prior release notes
 - [docs/releases/v0.12.0.md](docs/releases/v0.12.0.md) — prior release notes
